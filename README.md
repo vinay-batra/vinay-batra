@@ -11,6 +11,9 @@ Founder of Corvo, ChapterPrep & Lark (<!--stat:allUsers-->3,500+<!--/stat--> use
 - [Moreco Properties](https://morecoproperties.com): a rental listings site with an AI renter assistant, plus an owner dashboard whose rent ledger matches her books to the cent.
 - [One South Sycamore](https://onesouthsycamore.com): a website for a one-man flower shop in Newtown, PA. No prices, no cart, just his work and a way to call or text.
 
+**Research**
+- [Does Deliberation Debias? Exogenous Reasoning Effort and Behavioural Finance Bias in Large Language Model Portfolio Advisors](https://vinaybatra.org/research) (SSRN preprint, 2026). DOI [10.2139/ssrn.7691604](https://doi.org/10.2139/ssrn.7691604)
+
 Next.js · TypeScript · Python · Supabase · Claude API
 
 [vinaybatra.org](https://vinaybatra.org) · [LinkedIn](https://www.linkedin.com/in/vinay-batra)
